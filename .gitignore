@@ -1,0 +1,38 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/application-local.yml
+**/application-local.properties
+
+# Node / React
+node_modules/
+frontend/dist/
+frontend/build/
+.npm/
+
+# Java / Maven / Spring Boot
+backend/target/
+*.class
+*.jar
+*.war
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Test and coverage output
+coverage/
+.nyc_output/
